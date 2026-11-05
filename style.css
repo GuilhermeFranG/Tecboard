@@ -1,0 +1,202 @@
+/* Reset */
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+/* Definção de fontes */
+@font-face {
+    font-family: "Unbounded";
+    src: url("fonts/Unbounded-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Poppins";
+    src: url("fonts/Poppins-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Raíz de cores e fontes */
+:root {
+    --roxo-destaque: #9747FF;
+    --roxo-hover: #8233E8;
+    --off-white: #F5F5F5;
+    --fundo-light: #FFFFFF;
+    --preto-grafite: #232323;
+    --fundo-dark: #0E1014;
+    --fonte-principal: "Unbounded", sans-serif;
+    --fonte-secundária: "Poppins", sans-serif;
+}
+
+/* Estilo desktop */
+body {
+    background-color: var(--fundo-dark);
+    color: var(--fundo-light);
+}
+
+header {
+    margin-top: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#tec-logo {
+    margin-right: 20%;
+}
+
+button {
+    background-color: var(--fundo-dark);
+    border: none;
+    cursor: pointer;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 60px 20px 0;
+}
+
+h1 {
+    font-family: var(--fonte-principal);
+    font-size: 50px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+strong {
+    color: var(--roxo-destaque);
+}
+
+p {
+    font-family: var(--fonte-secundária);
+    font-size: 18px;
+    width: 50%;
+    text-align: center;
+}
+
+#demo-btn {
+    font-family: var(--fonte-secundária);
+    font-weight: 600;
+    text-decoration: none;
+    color: var(--off-white);
+    padding: 20px 30px;
+    width: 270px;
+    height: 55px;
+    line-height: 15px;
+    border-radius: 36px;
+    font-size: 18px;
+    margin: 40px auto;
+    transition: all .3s ease;
+    text-align: center;
+    cursor: pointer;
+}
+
+#demo-btn:hover {
+    scale: 1.05;
+}
+
+#demo-btn:active {
+    opacity: 0.75;
+    scale: 1.03;
+}
+
+#main-img {
+    margin: 0 0 60px 30px;
+}
+
+.light {
+    background-color: var(--roxo-hover);
+}
+
+.light:hover {
+    background-color: var(--roxo-destaque);
+}
+
+.dark {
+    background-color: var(--roxo-destaque);
+}
+
+.dark:hover {
+    background-color: var(--roxo-hover);
+}
+
+/* Estilos tablet */
+@media (max-width: 768px) {
+    header {
+        margin-top: 65px;
+        justify-content: space-evenly;
+    }
+
+    #tec-logo {
+        margin-right: 30%;
+    }
+
+    p {
+        width: 68%;
+    }
+
+    #main-img {
+        width: 670px;
+        height: 350px;
+        margin: 0 0 50px 50px;
+    }
+}
+
+/* Estilos Mobile */
+@media (max-width: 375px) {
+    header {
+        margin-top: 30px;
+    }
+
+    #tec-logo {
+        width: 200px;
+        height: 30px;
+        margin-left: 20px;
+    }
+
+    #mode-img {
+        width: 35px;
+        height: 35px;
+        margin-right: 20px;
+    }
+
+    section {
+        margin: 60px 17px 0;
+    }
+
+    h1 {
+        width: 328px;
+        font-size: 40px;
+    }
+
+    p {
+        width: 100%;
+        font-size: 20px;
+        margin-top: 24px;
+    }
+
+    #demo-btn {
+        padding: 10px 20px;
+        width: 250px;
+        height: 66px;
+        line-height: 45px;
+        font-size: 20px;
+        margin: 60px auto;
+    }
+
+    #main-img {
+        width: 350px;
+        height: 250px;
+        margin: 0 0 50px 15px
+    }
+}
