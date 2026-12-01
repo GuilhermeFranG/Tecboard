@@ -30,6 +30,8 @@
     --fundo-light: #FFFFFF;
     --preto-grafite: #232323;
     --fundo-dark: #0E1014;
+    --ciano-destaque: #1ab79d;
+    --amarelo-destaque: #ffe500;
     --fonte-principal: "Unbounded", sans-serif;
     --fonte-secundária: "Poppins", sans-serif;
 }
@@ -71,10 +73,42 @@ h1 {
     width: 100%;
     text-align: center;
     margin-bottom: 24px;
+    transition: color .3s ease;
+}
+
+.h1-dark {
+    color: var(--fundo-light);
+    cursor: default;
+}
+
+.h1-dark:hover {
+    color: var(--amarelo-destaque);
+}
+
+.h1-light {
+    color: var(--fundo-dark);
+    cursor: default;
+}
+
+.h1-light:hover {
+    color: var(--ciano-destaque);
 }
 
 strong {
+    transition: color .3s ease;
+}
+
+.strong-dark,
+.strong-light {
     color: var(--roxo-destaque);
+}
+
+.strong-dark:hover {
+    color: var(--off-white);
+}
+
+.strong-light:hover {
+    color: var(--fundo-dark);
 }
 
 p {
@@ -82,6 +116,7 @@ p {
     font-size: 18px;
     width: 50%;
     text-align: center;
+    text-shadow: 10px 10px 30px var(--amarelo-destaque);
 }
 
 #demo-btn {
@@ -114,19 +149,19 @@ p {
     margin: 0 0 60px 30px;
 }
 
-.light {
+.light-demo {
     background-color: var(--roxo-hover);
 }
 
-.light:hover {
+.light-demo:hover {
     background-color: var(--roxo-destaque);
 }
 
-.dark {
+.dark-demo {
     background-color: var(--roxo-destaque);
 }
 
-.dark:hover {
+.dark-demo:hover {
     background-color: var(--roxo-hover);
 }
 
